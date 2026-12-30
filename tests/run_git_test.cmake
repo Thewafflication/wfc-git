@@ -5,7 +5,24 @@ file(REMOVE_RECURSE "${SCRATCH}")
 file(MAKE_DIRECTORY "${SCRATCH}/a folder")
 file(TO_NATIVE_PATH "${SCRATCH}/a folder" folder)
 # Settings of the user, and the repository whose hook runs this test, stay out.
-foreach(name GIT_DIR GIT_INDEX_FILE GIT_WORK_TREE GIT_PREFIX)
+foreach(
+  name
+  GIT_DIR
+  GIT_COMMON_DIR
+  GIT_WORK_TREE
+  GIT_INDEX_FILE
+  GIT_PREFIX
+  GIT_OBJECT_DIRECTORY
+  GIT_AUTHOR_NAME
+  GIT_AUTHOR_EMAIL
+  GIT_AUTHOR_DATE
+  GIT_COMMITTER_NAME
+  GIT_COMMITTER_EMAIL
+  GIT_COMMITTER_DATE
+  GIT_EDITOR
+  GIT_CONFIG_PARAMETERS
+  GIT_CONFIG_COUNT
+)
   unset(ENV{${name}})
 endforeach()
 set(ENV{GIT_CONFIG_GLOBAL} "${SCRATCH}/none")
