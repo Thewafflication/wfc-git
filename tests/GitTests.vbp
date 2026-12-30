@@ -1,0 +1,6 @@
+Type=Exe
+Class=WfcGit; ..\WfcGit.cls
+Module=GitTest; GitTest.bas
+Startup="Sub Main"
+Name="GitTests"
+ExeName32="GitTests.exe"

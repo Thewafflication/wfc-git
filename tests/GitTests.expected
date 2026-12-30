@@ -1,0 +1,80 @@
+available: True
+open what is none: no
+  fatal: cannot change to '@DIR@\none': No such file or directory
+status without a repository: no
+  No repository is open.
+create: yes
+\work
+name: yes
+address: yes
+line ends: yes
+signing: yes
+hooks: yes
+first branch: yes
+remote: yes
+origin: yes
+status: yes
+  on 'main' behind '' +0 -0 unborn
+  [ ?] 100% & more.bas
+  [ ?] it's [3].bas
+  [ ?] one.bas
+  [ ?] sub folder\two.bas
+stage: yes
+status: yes
+  on 'main' behind '' +0 -0 unborn
+  [A ] 100% & more.bas
+  [A ] one.bas
+  [A ] sub folder\two.bas
+  [ ?] it's [3].bas
+unstage: yes
+commit: yes
+stage all: yes
+commit: yes
+status: yes
+  on 'main' behind '' +0 -0
+log: yes
+  Second by Tester dated
+  A "quoted" caf<E9> <D83D><DE00> & 100% by Tester dated
+log of a file: yes
+   1 
+  -first
+  +changed
+staged: 0
+committed: first
+discard: yes
+discard what git does not know: no
+  error: pathspec 'new.bas' did not match any file(s) known to git
+status: yes
+  on 'main' behind '' +0 -0
+nothing to commit: no
+  On branch main
+push: yes
+status: yes
+  on 'main' behind 'origin/main' +0 -0
+branch: yes
+bad branch: no
+  This is not a name for a branch: a b & c
+stage all: yes
+status: yes
+  on 'feature/x' behind '' +0 -0
+  [R ] uno.bas from one.bas
+commit in the background: yes
+at the same time: no
+  git is still busy with the command before.
+done: True
+branches: yes
+  feature/x
+  main
+switch: yes
+switch to none: no
+  fatal: invalid reference: nowhere
+merge: yes
+status: yes
+  on 'main' behind 'origin/main' +1 -0
+fetch: yes
+pull: yes
+push: yes
+status: yes
+  on 'main' behind 'origin/main' +0 -0
+without git: no
+  There is no git.exe on this PC.
