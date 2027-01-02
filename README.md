@@ -14,6 +14,23 @@ Use it in one of two ways:
   uses COM: `wfc build wfcgit.vbp -o wfcgit.dll`. Register it with
   `regsvr32 wfcgit.dll`; its class is `WfcGitLibrary.WfcGit`.
 
+## Install
+
+Each release is a signed [WPM](https://github.com/Thewafflication/wpm) repository:
+
+```powershell
+curl.exe -LO https://github.com/Thewafflication/wfc-git/releases/latest/download/wfc-release.public
+wpm trust add wfc-release.public
+wpm repo add https://github.com/Thewafflication/wfc-git/releases/latest/download
+wpm update
+wpm install wfc-git
+```
+
+The files are in `lib\wfcgit\<version>` of WFC then (`%WFC_HOME%`, else
+`%ProgramFiles%\WFC`), or in `%LOCALAPPDATA%\Programs\WFC` if you may not write
+there; WPM says which. Add `WfcGit.cls` from there. A newer version gets a folder
+beside it. Removing WFC removes these files too.
+
 ## Example
 
 ```vb
@@ -78,6 +95,10 @@ tests. From a WFC build folder:
 ```powershell
 ctest -C Debug -L git
 ```
+
+A release: raise `VERSION`, write `docs/releases/<version>.md`, and push a tag with
+the version. The workflow Release tests, signs, publishes, and installs from the
+public address. Started by hand it publishes nothing.
 
 ## License
 
